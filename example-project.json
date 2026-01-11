@@ -1,0 +1,51 @@
+{
+    "id": "w-example123",
+    "name": "Example Widget",
+    "title": "Need Help?",
+    "description": "Choose your preferred contact method and we'll get back to you!",
+    "channels": [
+        {
+            "type": "telegram",
+            "label": "Telegram",
+            "enabled": true,
+            "placeholder": "username",
+            "iconMode": "default"
+        },
+        {
+            "type": "whatsapp",
+            "label": "WhatsApp",
+            "enabled": true,
+            "placeholder": "79001234567",
+            "iconMode": "default"
+        },
+        {
+            "type": "gmail",
+            "label": "Gmail",
+            "enabled": true,
+            "placeholder": "yourname",
+            "iconMode": "default"
+        },
+        {
+            "type": "proton",
+            "label": "Proton Mail",
+            "enabled": false,
+            "placeholder": "yourname",
+            "iconMode": "default"
+        }
+    ],
+    "themeColor": "#4f46e5",
+    "position": "bottom-right",
+    "createdAt": 1704067200000,
+    "widgetIconMode": "default",
+    "widgetSize": 64,
+    "widgetOutlineWidth": 0,
+    "widgetOutlineColor": "#000000",
+    "widgetBorderRadius": 24,
+    "backgroundType": "solid",
+    "themeGradient": "linear-gradient(135deg, #6366f1 0%, #a855f7 100%)",
+    "panelStyle": "classic",
+    "panelWidth": 340,
+    "descriptionRows": 2,
+    "showMessageField": true,
+    "messagePlaceholder": "How can we help?"
+}
